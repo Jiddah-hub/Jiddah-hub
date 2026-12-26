@@ -1,36 +1,23 @@
-# Hi, I'm Hauwa 👋
+Hi, I’m Jiddah! 👋
 
-🌱 I’m currently learning Python and Web Development  
-💻 Beginner developer building projects step by step  
-🚀 Interested in software development and problem-solving  
+🎓 Computer Science Graduate
 
-## 🔧 Technologies & Tools
-- Python
-- HTML & CSS
-- javascript
-- Git & GitHub
-- VS Code / WebStorm
+💻 Aspiring Software Developer with an interest in Web Development and Artificial Intelligence.
 
-## 📌 Current Goals
-- Build projects
-- Improve my GitHub portfolio
-- Learn modern frontend libraries and frameworks 
+🌱 Currently improving my JavaScript skills and learning modern web development technologies, including React.
 
-## 🤝 Let’s Connect
-- Open to learning, collaboration, and growth
+🛠️ Technologies & Skills
 
+* HTML
+* CSS
+* JavaScript (Beginner)
+* Python (Fundamentals)
+* Git & GitHub
 
-<!--
-**Jiddah-hub/Jiddah-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 What I’m Working Towards
 
-Here are some ideas to get you started:
+Building practical projects, improving my programming skills, gaining industry experience, and growing into a skilled software engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 My Goal: To use technology to solve real-world problems and make a meaningful impact.
+
+Thanks for visiting my GitHub profile!
