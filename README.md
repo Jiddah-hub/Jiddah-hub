@@ -2,7 +2,7 @@ Hi, I’m Jiddah! 👋
 
 🎓 Computer Science Graduate
 
-💻 Aspiring Software Developer with an interest in Web Development and Artificial Intelligence.
+💻 Aspiring Software Engineer with an interest in Web Development and Artificial Intelligence.
 
 🌱 Currently improving my JavaScript skills and learning modern web development technologies, including React.
 
